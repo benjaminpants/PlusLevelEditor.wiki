@@ -69,8 +69,29 @@ Starts the events and the level timer. This can only be called once.
 ## GetBaldi()
 This gets the current Baldi. If there are multiple it returns the first one it finds, which is usually the first one spawned. This can return nil if Baldi hasn't been spawned yet.
 
+## StartEvent(eventId, time, doJingle)
+This starts the event with the specified event id, with the id being the id used in the level loader. The time is how long the event lasts, if it is 0 or below, the time will be randomly chosen in the same way as the regular random events. If doJingle is true, the usual event fanfare will occur with Baldi announcing it on the TV. Otherwise, the event will just happen instantly.
+
+## GetNPCTimeScale()
+Returns the current NPC timescale.
+
+## GetEnvironmentTimeScale()
+Returns the current Environment timescale.
+
+## GetPlayerTimeScale()
+Returns the current Player timescale.
+
 ## notebookAngerVal
 This variable is the amount that Baldi will get angry by when you collect a notebook. If you collect a notebook before Baldi is spawned, this value will get changed.
+
+## npcTimeScaleMod
+This variable is the current npc timescale modifier. (not the current npc timescale) Changing this value will speed up or slow down the speed of npcs.
+
+## environmentTimeScaleMod
+This variable is the current environment timescale modifier. (not the current environment timescale) Changing this value will speed up or slow down the speed of the environment.
+
+## playerTimeScaleMod
+This variable is the current player timescale modifier. (not the current player timescale) Changing this value will speed up or slow down the speed of the player.
 
 # NPC Functions and Variables
 
