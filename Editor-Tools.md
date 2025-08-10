@@ -3,9 +3,10 @@ A tool is a class that inherits from the EditorTool class. A tool is anything yo
 
 A tool also requires an id, this id is saved into the file so the tool can easily be referenced. It also by default is used to create the title and description localization keys.
 
-In general, when working with a tool, you will have to refer to EditorController.Instance to get most things done.
+In general, when working with a tool, you will have to refer to EditorController.Instance to get most things done, such as adding IEditorVisuals or adding content to EditorController.Instance.levelData
 
-There are two built in abstract classes that inherit from EditorTool that you can use to avoid re-implementing basic logic, assuming you don't need anything extra.
+# Tool bases
+There are two built in abstract classes or "tool bases" that inherit from EditorTool that you can use to avoid re-implementing basic logic, assuming you don't need anything extra.
 
 ## PointTool
 The functionality of this tool base is simple. Click on a cell, then it will "place" something. This base is used by lights and basic objects without rotation.
