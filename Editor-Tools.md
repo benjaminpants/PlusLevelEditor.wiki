@@ -5,6 +5,46 @@ A tool also requires an id, this id is saved into the file so the tool can easil
 
 In general, when working with a tool, you will have to refer to EditorController.Instance to get most things done, such as adding IEditorVisuals or adding content to EditorController.Instance.levelData
 
+# Built in tools
+
+Unless you are adding a structure or some kind of special utility tool, you almost never need to actually create your own tool.
+
+Below is the list of tools for various different types in the editor. Constructing these is usually as easy as passing in a string for the element ID and then a sprite for the icon in editor.
+
+* ActivityTool
+* DoorTool
+* ElevatorTool
+* NPCTool
+* ObjectTool
+* ObjectToolNoRotation
+* PosterTool
+* RoomTool
+* WindowTool
+
+There is also BulkObjectTool and BulkObjectRandomizedTool.
+
+Below are examples for creating each, copied from the editor source code. (Modified slightly as the editor uses internal/private constructors that don't need the sprite to be passed in.)
+
+This tool places 5 lockers side by side, relative to the direction the user selects.
+`new BulkObjectTool("multilockers", multiLockerSprite, new BulkObjectData[]`
+                `{`
+                    `new BulkObjectData("locker", new Vector3(-4f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(-2f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(0f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(2f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(4f,0f,4f))`
+                `}),`
+
+This tool places 5 lockers side by side, with one of them being randomly being a blue locker. Relative to the direction the user selects.
+`new BulkObjectRandomizedTool("lockerrandomblue", lockerRandomBlueSprite, new BulkObjectData[]`
+                `{`
+                    `new BulkObjectData("locker", new Vector3(-4f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(-2f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(0f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(2f,0f,4f)),`
+                    `new BulkObjectData("locker", new Vector3(4f,0f,4f))`
+                `}, new List<KeyValuePair<string, string>>() { new KeyValuePair<string, string>("locker", "bluelocker") }),`
+
 # Tool bases
 There are two built in abstract classes or "tool bases" that inherit from EditorTool that you can use to avoid re-implementing basic logic, assuming you don't need anything extra.
 
