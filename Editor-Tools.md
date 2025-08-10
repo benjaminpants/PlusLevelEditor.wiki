@@ -26,14 +26,16 @@ There is also BulkObjectTool and BulkObjectRandomizedTool.
 Below are examples for creating each, copied from the editor source code. (Modified slightly as the editor uses internal/private constructors that don't need the sprite to be passed in.)
 
 This tool places 5 lockers side by side, relative to the direction the user selects.
-`new BulkObjectTool("multilockers", multiLockerSprite, new BulkObjectData[]`
-                `{`
-                    `new BulkObjectData("locker", new Vector3(-4f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(-2f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(0f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(2f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(4f,0f,4f))`
-                `}),`
+`
+new BulkObjectTool("multilockers", new BulkObjectData[]
+                {
+                    new BulkObjectData("locker", new Vector3(-4f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(-2f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(0f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(2f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(4f,0f,4f))
+                }),
+`
 
 This tool places 5 lockers side by side, with one of them being randomly being a blue locker. Relative to the direction the user selects.
 `new BulkObjectRandomizedTool("lockerrandomblue", lockerRandomBlueSprite, new BulkObjectData[]`
