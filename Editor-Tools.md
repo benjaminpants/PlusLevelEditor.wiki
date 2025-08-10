@@ -60,13 +60,13 @@ There are two built in abstract classes or "tool bases" that inherit from Editor
 ## PointTool
 The functionality of this tool base is simple. Click on a cell, then it will "place" something. This base is used by lights and basic objects without rotation.
 
-All you need to do to is implement TryPlace.
+All you need to do to is implement TryPlace. Note that this can do anything you want.
 
 There is also ValidLocation, which is checked before TryPlace is called.
 
 ## PlaceAndRotateTool
 The functionality of this tool base is simple. Click on a cell, then select a rotation, which will then place something. This base is used by windows, doors, and more.
 
-When you inherit from this tool, all you need to do is implement TryPlace. Note that "place" here can be anything you want.
+When you inherit from this tool, all you need to do is implement TryPlace. Note that this can do anything you want.
 
 There is also ValidLocation, which is used to determine if a tool should enter the rotation selection phase when a cell is clicked. 
