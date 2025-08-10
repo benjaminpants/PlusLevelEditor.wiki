@@ -46,8 +46,11 @@ Note that depending on your object, you may wish to further tweak it to display 
 ## Items
 Items don't need any special setup. See the section in this page about tools.
 
+## NPCs
+Adding NPCs to the editor can be done through the `AddNPCVisual(string key, NPC npc)` method in EditorInterface. You usually don't need to do further adjustments. (At the moment.)
+
 ## Activities
-Adding activites to the editor can be done through the `AddActivityVisual(string key, GameObject obj)` method in EditorInterface. You may need to manually add or adjust the hitboxes, as it's the returned GameObject that needs the appropriate collider.
+Adding activities to the editor can be done through the `AddActivityVisual(string key, GameObject obj)` method in EditorInterface. You may need to manually add or adjust the hitboxes, as it's the returned GameObject that needs the appropriate collider.
 
 ## Structures
 Refer to the dedicated structures page.
