@@ -1,6 +1,6 @@
 In the editor, you can select "Custom Challenge", which allows you to write lua scripts to make basic custom challenges.
 
-**Disclaimer: The Lua scripting system is designed for creating custom challenge maps, not for custom items/npcs/etc or making Hide and Seek maps. (So don't ask for Happy Baldi and stuff.**
+**Disclaimer: The Lua scripting system is designed for creating custom challenge maps, not for custom items/npcs/etc or making Hide and Seek maps. (So don't ask for Happy Baldi and stuff.)**
 
 Lua scripts have some optional functions, and some required ones. You MUST have the required functions in your script or you will get errors.
 
