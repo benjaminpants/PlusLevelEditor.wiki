@@ -19,7 +19,6 @@ Called before initialized, globals are still undefined. The table returned is us
 Below is an example function that has all the values at their default.
 
 `
-
 function SetupPlayerProperties()
 	return {
 		walkSpeed=16,
@@ -48,7 +47,6 @@ This is called whenever a notebook gets collected.
 This is called whenever the game wants to make Baldi angry. The return value of this method can be used to change how angry Baldi gets. Below is an example function that makes Baldi get twice as angry.
 
 `
-
 function AngerBaldi(value)
 	return value * 2
 end
