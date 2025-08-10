@@ -7,7 +7,7 @@ In general, when working with a tool, you will have to refer to EditorController
 
 # Built in tools
 
-Unless you are adding a structure or some kind of special utility tool, you almost never need to actually create your own tool.
+Unless you are adding a structure or some kind of special utility tool, you almost never need to actually create your own tool class.
 
 Below is the list of tools for various different types in the editor. Constructing these is usually as easy as passing in a string for the element ID and then a sprite for the icon in editor.
 
