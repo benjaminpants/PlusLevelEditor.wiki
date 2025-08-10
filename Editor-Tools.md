@@ -27,25 +27,27 @@ Below are examples for creating each, copied from the editor source code. (Modif
 
 This tool places 5 lockers side by side, relative to the direction the user selects.
 `
-new BulkObjectTool("multilockers", new BulkObjectData[]
+new BulkObjectTool("multilockers", multiLockerSprite, new BulkObjectData[]
                 {
                     new BulkObjectData("locker", new Vector3(-4f,0f,4f)),
                     new BulkObjectData("locker", new Vector3(-2f,0f,4f)),
                     new BulkObjectData("locker", new Vector3(0f,0f,4f)),
                     new BulkObjectData("locker", new Vector3(2f,0f,4f)),
                     new BulkObjectData("locker", new Vector3(4f,0f,4f))
-                }),
+                });
 `
 
 This tool places 5 lockers side by side, with one of them being randomly being a blue locker. Relative to the direction the user selects.
-`new BulkObjectRandomizedTool("lockerrandomblue", lockerRandomBlueSprite, new BulkObjectData[]`
-                `{`
-                    `new BulkObjectData("locker", new Vector3(-4f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(-2f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(0f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(2f,0f,4f)),`
-                    `new BulkObjectData("locker", new Vector3(4f,0f,4f))`
-                `}, new List<KeyValuePair<string, string>>() { new KeyValuePair<string, string>("locker", "bluelocker") }),`
+`
+new BulkObjectRandomizedTool("lockerrandomblue", randomBlueLockerSprite, new BulkObjectData[]
+                {
+                    new BulkObjectData("locker", new Vector3(-4f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(-2f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(0f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(2f,0f,4f)),
+                    new BulkObjectData("locker", new Vector3(4f,0f,4f))
+                }, new List<KeyValuePair<string, string>>() { new KeyValuePair<string, string>("locker", "bluelocker") });
+`
 
 # Tool bases
 There are two built in abstract classes or "tool bases" that inherit from EditorTool that you can use to avoid re-implementing basic logic, assuming you don't need anything extra.
