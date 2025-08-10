@@ -28,6 +28,7 @@ Below are examples for creating each, copied from the editor source code. (Modif
 This tool places 5 lockers side by side, relative to the direction the user selects.
 `
 new BulkObjectTool("multilockers", multiLockerSprite, new BulkObjectData[]
+
                 {
                     new BulkObjectData("locker", new Vector3(-4f,0f,4f)),
                     new BulkObjectData("locker", new Vector3(-2f,0f,4f)),
