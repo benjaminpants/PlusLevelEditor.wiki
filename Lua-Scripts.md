@@ -28,7 +28,7 @@ function SetupPlayerProperties()
 		staminaRise=20
 	}
 end
-``
+`
 
 ## ExitedSpawn()
 This is called when the player leaves the elevator. It is recommended you call `self:SpawnNPCs()` and `self:StartEventTimers()` here, but you do not have to.
