@@ -63,14 +63,22 @@ You may have seen the "self" variable being used. This refers to BB+'s game mana
 ## SpawnNPCs()
 Spawns all the NPCs that were placed in the editor.
 
-## StartEventTimers
+## StartEventTimers()
 Starts the events and the level timer. This can only be called once.
 
-## GetBaldi
+## GetBaldi()
 This gets the current Baldi. If there are multiple it returns the first one it finds, which is usually the first one spawned. This can return nil if Baldi hasn't been spawned yet.
 
+## notebookAngerVal
+This variable is the amount that Baldi will get angry by when you collect a notebook. If you collect a notebook before Baldi is spawned, this value will get changed.
+
 # NPC Functions and Variables
-TODO
+
+NPC Variables:
+* moveSpeedMultiplier
+
+## moveSpeedMultiplier
+This variable is a multiplier to the NPC's movement speed, higher values make the NPC faster while lower values make the NPC slower.
 
 # Baldi Functions And Variables
 Baldi shares all the functions and variables with NPCs. But he also has the additional functions:
