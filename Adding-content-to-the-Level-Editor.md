@@ -43,6 +43,9 @@ Note that depending on your object, you may wish to further tweak it to display 
 * `AddObjectVisualWithCustomCapsuleCollider(string key, GameObject obj, float radius, float height, int direction, Vector3 center)`
 * `AddObjectVisualWithMeshCollider(string key, GameObject obj, bool convex)`
 
+## Items
+Items don't need any special setup. See the section in this page about tools.
+
 ## Activities
 Adding activites to the editor can be done through the `AddActivityVisual(string key, GameObject obj)` method in EditorInterface. You may need to manually add or adjust the hitboxes, as it's the returned GameObject that needs the appropriate collider.
 
